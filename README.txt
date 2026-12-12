@@ -1,5 +1,5 @@
 GREAT ORANGE: FOUR ARMS  R1.0.0  (companion plugin for the Custom Characters mod, useless without it, customchar can be found in the art channel of the Target Planet Discord server)
-				 (Works with Pan4ur's Multiplayer mod 0.5.4, requires the Custom Accessories mod 1.2.0 for same-gun dual wielding)
+(Works with Pan4ur's Multiplayer mod 0.5.4, requires the Custom Accessories mod 1.2.0 for same-gun dual wielding)
 Designer: Johnny   Code: Claude (Sonnet 5.5)
 
 INSTALL
